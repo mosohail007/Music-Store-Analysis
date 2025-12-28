@@ -30,6 +30,10 @@ Execute the SQL queries from the analysis.sql file.
 
 💡 Tip: If using PostgreSQL, you may directly restore the database using the provided backup file to save time.
 
+![Schema Diagram](https://github.com/mosohail007/Music-Store-Analysis/blob/4d39a23c9f1fd7be700daf4bcd50b23b47ee860c/MusicDatabaseSchema.png)
+
+
+
 Schema Diagram
 
 Database & Tools Used
